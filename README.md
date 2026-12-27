@@ -38,7 +38,7 @@ I trained a model to estimate rents that landlords don't post. LightGBM, CatBoos
 | Model alone | 8.4% | 12.1% |
 | Model + other rents in the building | **6.6%** | **7.3%** |
 
-It is weaker on shared bedrooms and when trained only on old rents. The [model notes](ml/README.md) cover the method, the limits and what is missing. It was trained on private data that isn't published, so the app here estimates from similar posted rents instead.
+It is weaker on shared bedrooms and when trained only on old rents. The [model notes](ml/README.md) cover the method, the limits and what is missing. It was trained on private data. The trained model and its estimates are not published yet, pending a review of data sources and usage rights. Until then, the app here estimates from similar posted rents instead.
 
 ## How it works
 
