@@ -1,4 +1,4 @@
-# USC Housing Search
+# RentMaps
 
 A map of student rentals near USC, built to answer one question: what would each of us actually pay?
 
@@ -38,7 +38,7 @@ I trained a model to estimate rents that landlords don't post. LightGBM, CatBoos
 | Model alone | 8.4% | 12.1% |
 | Model + other rents in the building | **6.6%** | **7.3%** |
 
-It is weaker on shared bedrooms and when trained only on old rents. The [model notes](ml/README.md) cover the method, the limits and what is missing. The training data can't be published, so the app here estimates from similar posted rents instead.
+It is weaker on shared bedrooms and when trained only on old rents. The [model notes](ml/README.md) cover the method, the limits and what is missing. It was trained on private data that isn't published, so the app here estimates from similar posted rents instead.
 
 ## How it works
 
@@ -66,8 +66,8 @@ The server uses only Python's standard library. The page is plain JavaScript wit
 You need Python 3.9 or newer.
 
 ```sh
-git clone https://github.com/JACKROHLOFF/USC-Apartment-Map.git
-cd USC-Apartment-Map
+git clone https://github.com/JACKROHLOFF/RentMaps.git
+cd RentMaps
 python3 server.py
 ```
 
@@ -91,8 +91,8 @@ This replaces the published data in your copy. It waits between requests, so it 
 ./run_tests.sh
 ```
 
-Landlords can [open an issue](https://github.com/JACKROHLOFF/USC-Apartment-Map/issues) to correct or remove a listing.
+Landlords can [open an issue](https://github.com/JACKROHLOFF/RentMaps/issues) to correct or remove a listing.
 
 ---
 
-Not affiliated with USC or any landlord. The app has no accounts or tracking; saved places stay in your browser. Parcel and address data come from Los Angeles County, housing case records from the City of Los Angeles, and area rent levels from Zillow. The background map and patrol boundary use data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the Open Database License; the boundary follows USC's published route. Occupancy figures are estimates, not legal limits.
+RentMaps is an independent student project. It is not affiliated with USC, USC Housing or any landlord. The app has no accounts or tracking; saved places stay in your browser. Parcel and address data come from Los Angeles County, housing case records from the City of Los Angeles, and area rent levels from Zillow. The background map and patrol boundary use data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the Open Database License; the boundary follows USC's published route. Occupancy figures are estimates, not legal limits.

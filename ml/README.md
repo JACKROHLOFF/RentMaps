@@ -32,6 +32,6 @@ Listing descriptions are not used as text features because they can contain the 
 
 ## What is missing here
 
-The training data and trained models are not published, because some rents came from sources that can't be republished. The results above can't be reproduced from this repository, and the app here uses estimates from similar posted rents instead of the model.
+The model was trained on private data. That data and the trained models are not published. The results above can't be reproduced from this repository, and the app here uses estimates from similar posted rents instead of the model.
 
 The code does run on the published facts. `./train.sh --data-only` builds a cleaned dataset from them. `./train.sh` runs everything and needs a Mac, [uv](https://docs.astral.sh/uv/) and a long wait; the full run has not been tested on the public data yet.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""USC Housing Search local server.  Run:  python3 server.py   then open http://localhost:8304
+"""RentMaps local server.  Run:  python3 server.py   then open http://localhost:8304
   POST /api/refresh    run scraper/refresh.py, streams progress (text/event-stream)
   GET  /*              static files from public/"""
 import base64, hmac, fcntl, gzip, hashlib, io, time, json, os, re, subprocess, sys, threading, http.server, socketserver, urllib.parse
@@ -124,5 +124,5 @@ if __name__ == "__main__":
     if not index.exists() or index.stat().st_mtime_ns<max(path.stat().st_mtime_ns for path in sources):
         from webdata import build_index
         build_index(data)
-    print(f"USC Housing Search → http://localhost:{PORT}")
+    print(f"RentMaps → http://localhost:{PORT}")
     Server(("0.0.0.0" if HOSTED else "127.0.0.1", PORT), H).serve_forever()
