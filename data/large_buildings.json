@@ -1,0 +1,1203 @@
+[
+{
+"name": "The Lorenzo",
+"addresses": [
+"325 W ADAMS BLVD"
+],
+"apns": [
+"5126-017-017"
+]
+},
+{
+"name": "University Gateway",
+"addresses": [
+"3335 S FIGUEROA ST"
+],
+"apns": [
+"5123-009-030"
+]
+},
+{
+"name": "Cardinal Gardens",
+"addresses": [
+"3131 MCCLINTOCK AVE"
+],
+"apns": [
+"5039-019-051"
+]
+},
+{
+"name": "Troy Hall / Troy East",
+"addresses": [
+"3025 ROYAL ST"
+],
+"apns": [
+"5123-012-025"
+]
+},
+{
+"name": "Parkside Apartments",
+"addresses": [
+"3730 MCCLINTOCK AVE"
+],
+"apns": [
+"5039-012-033"
+]
+},
+{
+"name": "Terry Manor",
+"addresses": [
+"3100 S VERMONT AVE"
+],
+"apns": [
+"5039-001-059"
+]
+},
+{
+"name": "West 27th Place",
+"addresses": [
+"2700 S FIGUEROA ST"
+],
+"apns": [
+"5123-018-033"
+]
+},
+{
+"name": "Hub LA Figueroa",
+"addresses": [
+"2722 S FIGUEROA ST"
+],
+"apns": [
+"5123-018-035"
+]
+},
+{
+"name": "Century",
+"addresses": [
+"3115 ORCHARD AVE"
+],
+"apns": [
+"5039-001-060"
+]
+},
+{
+"name": "Jefferson Flats",
+"addresses": [
+"1320 JEFFERSON BLVD",
+"1317 W JEFFERSON BLVD"
+],
+"apns": [
+"5040-019-047",
+"5040-024-025"
+]
+},
+{
+"name": "City Park Apartments",
+"addresses": [
+"1246 W 30TH ST",
+"1247 W 30TH ST"
+],
+"apns": [
+"5039-001-065",
+"5055-010-040"
+]
+},
+{
+"name": "Tuscany Apartments",
+"addresses": [
+"3760 S FIGUEROA ST"
+],
+"apns": [
+"5037-029-001"
+]
+},
+{
+"name": "Ward Villas",
+"addresses": [
+"1177 W ADAMS BLVD"
+],
+"apns": [
+"5055-022-035"
+]
+},
+{
+"name": "University Gardens",
+"addresses": [
+"1250 W JEFFERSON BLVD"
+],
+"apns": [
+"5040-028-027"
+]
+},
+{
+"apns": [
+"5124-024-013"
+]
+},
+{
+"name": "Washington View Apartments",
+"addresses": [
+"720 W WASHINGTON BLVD"
+],
+"apns": [
+"5124-034-009"
+]
+},
+{
+"name": "Hub LA Coliseum",
+"addresses": [
+"3800 S FIGUEROA ST"
+],
+"apns": [
+"5037-031-025"
+]
+},
+{
+"addresses": [
+"3107 S GRAND AVE"
+],
+"apns": [
+"5122-019-012"
+]
+},
+{
+"name": "Founders / Hillview",
+"addresses": [
+"2610 PORTLAND ST",
+"2605 SEVERANCE ST"
+],
+"apns": [
+"5123-002-021",
+"5123-002-022"
+]
+},
+{
+"name": "The 505",
+"addresses": [
+"505 W 31ST ST"
+],
+"apns": [
+"5123-020-029"
+]
+},
+{
+"addresses": [
+"1116 W 37TH ST"
+],
+"apns": [
+"5040-031-038"
+]
+},
+{
+"addresses": [
+"2719 ELLENDALE PL"
+],
+"apns": [
+"5055-008-026"
+]
+},
+{
+"name": "Ellendale Arms Apartments",
+"addresses": [
+"2711 ELLENDALE PL"
+],
+"apns": [
+"5055-008-027"
+]
+},
+{
+"addresses": [
+"2315 S FLOWER ST"
+],
+"apns": [
+"5126-005-004"
+]
+},
+{
+"addresses": [
+"720 W 27TH ST"
+],
+"apns": [
+"5123-016-021"
+]
+},
+{
+"name": "Icon Plaza",
+"addresses": [
+"3584 S FIGUEROA ST"
+],
+"apns": [
+"5123-022-026"
+]
+},
+{
+"addresses": [
+"2632 ELLENDALE PL"
+],
+"apns": [
+"5055-014-008"
+]
+},
+{
+"name": "Amistad Apartments",
+"addresses": [
+"1959 ESTRELLA AVE"
+],
+"apns": [
+"5124-033-027"
+]
+},
+{
+"addresses": [
+"459 W 38TH ST"
+],
+"apns": [
+"5037-030-023"
+]
+},
+{
+"name": "University Manor",
+"addresses": [
+"2700 ELLENDALE PL"
+],
+"apns": [
+"5055-013-023"
+]
+},
+{
+"name": "Regal Trojan",
+"addresses": [
+"870 W ADAMS BLVD"
+],
+"apns": [
+"5123-002-001"
+]
+},
+{
+"name": "Sierra / Pacific",
+"addresses": [
+"2638 PORTLAND ST",
+"2637 SEVERANCE ST"
+],
+"apns": [
+"5123-002-407",
+"5123-002-401"
+]
+},
+{
+"name": "Heritage 2353",
+"addresses": [
+"2353 PORTLAND ST"
+],
+"apns": [
+"5124-010-022"
+]
+},
+{
+"name": "Ellendale Trojan",
+"addresses": [
+"2620 ELLENDALE PL"
+],
+"apns": [
+"5055-014-007"
+]
+},
+{
+"name": "Palisades I & II",
+"addresses": [
+"1210 W ADAMS BLVD",
+"1248 W ADAMS BLVD",
+"1226 W ADAMS BLVD"
+],
+"apns": [
+"5055-026-038",
+"5055-014-026",
+"5055-026-039"
+]
+},
+{
+"addresses": [
+"2659 ELLENDALE PL",
+"2633 ELLENDALE PL"
+],
+"apns": [
+"5055-007-013",
+"5055-006-009"
+]
+},
+{
+"name": "Troyland",
+"addresses": [
+"955 W ADAMS BLVD"
+],
+"apns": [
+"5124-010-021"
+]
+},
+{
+"name": "Mardette Apartments",
+"addresses": [
+"2707 PORTLAND ST"
+],
+"apns": [
+"5123-001-402"
+]
+},
+{
+"addresses": [
+"800 W WASHINGTON BLVD"
+],
+"apns": [
+"5124-018-017"
+]
+},
+{
+"name": "Parq on Portland",
+"addresses": [
+"949 W ADAMS BLVD"
+],
+"apns": [
+"5124-010-020"
+]
+},
+{
+"name": "Centennial",
+"addresses": [
+"2390 PORTLAND ST"
+],
+"apns": [
+"5124-011-016"
+]
+},
+{
+"addresses": [
+"2815 S HOOVER ST"
+],
+"apns": [
+"5055-028-003"
+]
+},
+{
+"addresses": [
+"2611 PORTLAND ST"
+],
+"apns": [
+"5123-001-002"
+]
+},
+{
+"name": "The Royal",
+"addresses": [
+"3006 ROYAL ST"
+],
+"apns": [
+"5123-011-001"
+]
+},
+{
+"name": "3025 Mansion at USC",
+"addresses": [
+"3025 S FIGUEROA ST"
+],
+"apns": [
+"5123-010-029"
+]
+},
+{
+"addresses": [
+"2677 ELLENDALE PL"
+],
+"apns": [
+"5055-007-015"
+]
+},
+{
+"name": "Terrace",
+"addresses": [
+"1275 W 29TH ST"
+],
+"apns": [
+"5055-012-019"
+]
+},
+{
+"name": "University Regent",
+"addresses": [
+"1219 W 27TH ST"
+],
+"apns": [
+"5055-026-031"
+]
+},
+{
+"addresses": [
+"2913 S FLOWER STREET"
+],
+"apns": [
+"5123-019-029"
+]
+},
+{
+"name": "The Shrine Collection",
+"addresses": [
+"3030 SHRINE PL"
+],
+"apns": [
+"5123-010-028"
+]
+},
+{
+"addresses": [
+"1104 W 37TH PL"
+],
+"apns": [
+"5040-032-033"
+]
+},
+{
+"addresses": [
+"2727 S BUDLONG AVE"
+],
+"apns": [
+"5054-015-015"
+]
+},
+{
+"addresses": [
+"1256 W 29TH ST"
+],
+"apns": [
+"5055-030-012"
+]
+},
+{
+"name": "La Sorbonne",
+"addresses": [
+"1170 W 31ST ST"
+],
+"apns": [
+"5039-001-040"
+]
+},
+{
+"addresses": [
+"2667 ELLENDALE PL"
+],
+"apns": [
+"5055-007-014"
+]
+},
+{
+"addresses": [
+"2831 ELLENDALE PL"
+],
+"apns": [
+"5055-008-001"
+]
+},
+{
+"addresses": [
+"935 W 30TH ST"
+],
+"apns": [
+"5123-004-409"
+]
+},
+{
+"addresses": [
+"2020 OAK ST"
+],
+"apns": [
+"5124-015-906"
+]
+},
+{
+"name": "Washington View Apartments",
+"addresses": [
+"720 W WASHINGTON BLVD"
+],
+"apns": [
+"5124-034-008"
+]
+},
+{
+"addresses": [
+"2723 VAN BUREN PL"
+],
+"apns": [
+"5054-012-022"
+]
+},
+{
+"addresses": [
+"1208 W ADAMS BLVD"
+],
+"apns": [
+"5055-026-037"
+]
+},
+{
+"addresses": [
+"738 W 27TH ST"
+],
+"apns": [
+"5123-016-010"
+]
+},
+{
+"addresses": [
+"1180 W 29TH ST"
+],
+"apns": [
+"5055-030-022"
+]
+},
+{
+"addresses": [
+"848 W 23RD ST"
+],
+"apns": [
+"5124-023-008"
+]
+},
+{
+"addresses": [
+"2112 PARK GROVE AVE"
+],
+"apns": [
+"5124-031-003"
+]
+},
+{
+"addresses": [
+"2109 ESTRELLA AVE"
+],
+"apns": [
+"5124-031-031"
+]
+},
+{
+"name": "Fairmont",
+"addresses": [
+"2629 PORTLAND ST"
+],
+"apns": [
+"5123-001-400"
+]
+},
+{
+"addresses": [
+"1984 PARK GROVE AVE"
+],
+"apns": [
+"5124-018-009"
+]
+},
+{
+"addresses": [
+"867 W 23RD ST"
+],
+"apns": [
+"5124-022-017"
+]
+},
+{
+"addresses": [
+"2806 MENLO AVE",
+"2816 MENLO AVE"
+],
+"apns": [
+"5055-008-028",
+"5055-008-029"
+]
+},
+{
+"addresses": [
+"2928 S VERMONT AVE"
+],
+"apns": [
+"5055-010-045"
+]
+},
+{
+"addresses": [
+"947 W 30TH ST"
+],
+"apns": [
+"5123-004-408"
+]
+},
+{
+"addresses": [
+"3021 SHRINE PL"
+],
+"apns": [
+"5123-011-020"
+]
+},
+{
+"addresses": [
+"643 W 30TH ST"
+],
+"apns": [
+"5123-014-013"
+]
+},
+{
+"addresses": [
+"841 W 23RD ST"
+],
+"apns": [
+"5124-022-015"
+]
+},
+{
+"addresses": [
+"809 W 23RD ST"
+],
+"apns": [
+"5124-031-013"
+]
+},
+{
+"addresses": [
+"1225 W 36TH ST"
+],
+"apns": [
+"5040-018-030"
+]
+},
+{
+"name": "Helena",
+"addresses": [
+"1220 W 28TH ST"
+],
+"apns": [
+"5055-028-034"
+]
+},
+{
+"addresses": [
+"928 W 28TH ST"
+],
+"apns": [
+"5123-004-404"
+]
+},
+{
+"addresses": [
+"2343 SCARFF ST"
+],
+"apns": [
+"5124-012-021"
+]
+},
+{
+"addresses": [
+"2637 ELLENDALE PL"
+],
+"apns": [
+"5055-007-010"
+]
+},
+{
+"addresses": [
+"1286 W ADAMS BLVD"
+],
+"apns": [
+"5055-014-005"
+]
+},
+{
+"addresses": [
+"2331 PORTLAND ST"
+],
+"apns": [
+"5124-010-010"
+]
+},
+{
+"addresses": [
+"2801 ORCHARD AVE"
+],
+"apns": [
+"5055-012-001"
+]
+},
+{
+"addresses": [
+"2717 ORCHARD AVE"
+],
+"apns": [
+"5055-013-014"
+]
+},
+{
+"addresses": [
+"1129 W 27TH ST"
+],
+"apns": [
+"5055-025-029"
+]
+},
+{
+"addresses": [
+"3819 FLOWER DR"
+],
+"apns": [
+"5037-031-004"
+]
+},
+{
+"addresses": [
+"1130 W 36TH PL",
+"1147 W 37TH ST",
+"1129 W 37TH ST"
+],
+"apns": [
+"5040-030-046",
+"5040-030-016",
+"5040-030-019"
+]
+},
+{
+"addresses": [
+"2623 ELLENDALE PL"
+],
+"apns": [
+"5055-006-008"
+]
+},
+{
+"addresses": [
+"2651 ELLENDALE PL"
+],
+"apns": [
+"5055-007-012"
+]
+},
+{
+"addresses": [
+"2640 MENLO AVE"
+],
+"apns": [
+"5055-007-023"
+]
+},
+{
+"addresses": [
+"2801 ELLENDALE PL"
+],
+"apns": [
+"5055-008-007"
+]
+},
+{
+"addresses": [
+"1156 W ADAMS BLVD"
+],
+"apns": [
+"5055-025-021"
+]
+},
+{
+"addresses": [
+"1144 W 28TH ST"
+],
+"apns": [
+"5055-028-017"
+]
+},
+{
+"addresses": [
+"2816 ORCHARD AVE"
+],
+"apns": [
+"5055-028-042"
+]
+},
+{
+"addresses": [
+"1166 W 29TH ST"
+],
+"apns": [
+"5055-029-015"
+]
+},
+{
+"addresses": [
+"1232 W 29TH ST"
+],
+"apns": [
+"5055-030-015"
+]
+},
+{
+"addresses": [
+"721 W 30TH ST"
+],
+"apns": [
+"5123-013-004"
+]
+},
+{
+"addresses": [
+"803 W 30TH ST"
+],
+"apns": [
+"5123-013-007"
+]
+},
+{
+"addresses": [
+"2375 SCARFF ST"
+],
+"apns": [
+"5124-011-008"
+]
+},
+{
+"addresses": [
+"2119 OAK ST"
+],
+"apns": [
+"5124-013-020"
+]
+},
+{
+"addresses": [
+"1919 BONSALLO AVE"
+],
+"apns": [
+"5124-018-019"
+]
+},
+{
+"addresses": [
+"3756 RAYMOND AVE"
+],
+"apns": [
+"5040-013-001"
+]
+},
+{
+"addresses": [
+"2821 S HOOVER ST"
+],
+"apns": [
+"5055-028-002"
+]
+},
+{
+"name": "Seven Gables",
+"addresses": [
+"620 W 30TH ST"
+],
+"apns": [
+"5123-010-002"
+]
+},
+{
+"name": "Stardust",
+"addresses": [
+"634 W 27TH ST"
+],
+"apns": [
+"5123-015-005"
+]
+},
+{
+"addresses": [
+"1184 W 30TH ST"
+],
+"apns": [
+"5039-001-057"
+]
+},
+{
+"addresses": [
+"2617 ELLENDALE PL"
+],
+"apns": [
+"5055-006-007"
+]
+},
+{
+"addresses": [
+"1211 W 28TH ST"
+],
+"apns": [
+"5055-027-030"
+]
+},
+{
+"addresses": [
+"3036 S HOOVER ST"
+],
+"apns": [
+"5123-005-017"
+]
+},
+{
+"addresses": [
+"1026 W 22ND ST"
+],
+"apns": [
+"5124-006-018"
+]
+},
+{
+"addresses": [
+"1948 BONSALLO AVE"
+],
+"apns": [
+"5124-033-007"
+]
+},
+{
+"addresses": [
+"2678 MENLO AVE"
+],
+"apns": [
+"5055-007-009"
+]
+},
+{
+"addresses": [
+"2666 ELLENDALE PL"
+],
+"apns": [
+"5055-014-015"
+]
+},
+{
+"addresses": [
+"2300 SCARFF ST"
+],
+"apns": [
+"5124-023-001"
+]
+},
+{
+"addresses": [
+"3991 MENLO AVE"
+],
+"apns": [
+"5037-027-934"
+]
+},
+{
+"addresses": [
+"1082 W 30TH ST"
+],
+"apns": [
+"5039-019-045"
+]
+},
+{
+"addresses": [
+"1076 W 30TH ST"
+],
+"apns": [
+"5039-019-046"
+]
+},
+{
+"addresses": [
+"1156 W 36TH PL"
+],
+"apns": [
+"5040-030-012"
+]
+},
+{
+"addresses": [
+"1583 W 29TH ST"
+],
+"apns": [
+"5054-012-013"
+]
+},
+{
+"addresses": [
+"2664 S BUDLONG AVE"
+],
+"apns": [
+"5054-030-040"
+]
+},
+{
+"addresses": [
+"1243 W 24TH ST"
+],
+"apns": [
+"5055-017-006"
+]
+},
+{
+"addresses": [
+"1137 W 25TH ST"
+],
+"apns": [
+"5055-021-006"
+]
+},
+{
+"addresses": [
+"2620 ORCHARD AVE"
+],
+"apns": [
+"5055-026-019"
+]
+},
+{
+"addresses": [
+"2714 ORCHARD AVE"
+],
+"apns": [
+"5055-027-031"
+]
+},
+{
+"addresses": [
+"1150 W 29TH ST"
+],
+"apns": [
+"5055-029-018"
+]
+},
+{
+"name": "Regent",
+"addresses": [
+"1138 W 29TH ST"
+],
+"apns": [
+"5055-029-020"
+]
+},
+{
+"addresses": [
+"1240 W 29TH ST"
+],
+"apns": [
+"5055-030-014"
+]
+},
+{
+"addresses": [
+"2620 SEVERANCE ST"
+],
+"apns": [
+"5123-003-011"
+]
+},
+{
+"addresses": [
+"710 W 30TH ST"
+],
+"apns": [
+"5123-011-023"
+]
+},
+{
+"addresses": [
+"701 W 32ND ST"
+],
+"apns": [
+"5123-011-032"
+]
+},
+{
+"addresses": [
+"649 W 30TH ST"
+],
+"apns": [
+"5123-014-012"
+]
+},
+{
+"addresses": [
+"710 W 27TH ST"
+],
+"apns": [
+"5123-016-003"
+]
+},
+{
+"addresses": [
+"1005 W 23RD ST"
+],
+"apns": [
+"5124-006-011"
+]
+},
+{
+"addresses": [
+"1001 W 23RD ST"
+],
+"apns": [
+"5124-006-012"
+]
+},
+{
+"addresses": [
+"2318 SCARFF ST"
+],
+"apns": [
+"5124-023-003"
+]
+},
+{
+"addresses": [
+"2670 S BUDLONG AVE"
+],
+"apns": [
+"5054-030-041"
+]
+},
+{
+"addresses": [
+"2809 ELLENDALE PL"
+],
+"apns": [
+"5055-008-006"
+]
+},
+{
+"addresses": [
+"2826 S VERMONT AVE"
+],
+"apns": [
+"5055-009-003"
+]
+},
+{
+"addresses": [
+"2726 S VERMONT AVE"
+],
+"apns": [
+"5055-009-037"
+]
+},
+{
+"addresses": [
+"1119 W 29TH ST"
+],
+"apns": [
+"5055-028-020"
+]
+},
+{
+"apns": [
+"5124-012-002"
+]
+},
+{
+"addresses": [
+"801 W 23RD ST"
+],
+"apns": [
+"5124-031-012"
+]
+}
+]

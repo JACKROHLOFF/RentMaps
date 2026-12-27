@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Saved source pages and full scraped records stay on your machine
+data/raw/*
+!data/raw/parcels.json
+!data/raw/cams-addresses.json
+!data/raw/zori.json
+
+# Rebuilt by server.py from the published dataset
+public/data/search.json
+public/data/web/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.log
+tools/ocr
+data/ml/
+reports/

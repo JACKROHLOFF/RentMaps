@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "id": "Alex",
+      "privacy": "private",
+      "rentBudgetCents": 250000
+    },
+    {
+      "id": "Blair",
+      "privacy": "shared",
+      "rentBudgetCents": 150000
+    },
+    {
+      "id": "Casey",
+      "privacy": "shared",
+      "rentBudgetCents": 150000
+    }
+  ],
+  "period": "month",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "includePossible": true,
+  "limit": 5
+}

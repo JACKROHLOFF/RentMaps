@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:usc-housing:configuration-search:1",
+  "title": "Configuration search request v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "members",
+    "period"
+  ],
+  "properties": {
+    "members": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "privacy": {
+            "enum": [
+              "private",
+              "shared",
+              "either"
+            ],
+            "default": "either"
+          },
+          "rentBudgetCents": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000000
+          },
+          "totalBudgetCents": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000000
+          },
+          "studentLevel": {
+            "enum": [
+              "first_year",
+              "undergraduate",
+              "graduate"
+            ]
+          },
+          "maxRoommates": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 11
+          }
+        }
+      }
+    },
+    "period": {
+      "enum": [
+        "month",
+        "semester"
+      ]
+    },
+    "bedrooms": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 8
+    },
+    "bathrooms": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 20
+    },
+    "buildingId": {
+      "type": "string"
+    },
+    "academicYear": {
+      "type": "string"
+    },
+    "offerIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "moveInBy": {
+      "type": "string",
+      "format": "date"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 400,
+      "default": 50,
+      "$comment": "Maximum 100, or 400 with collapse: building."
+    },
+    "roomAssignments": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "additionalCostsByMemberCents": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100000000
+      }
+    },
+    "split": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "enum": [
+            "equal_rooms",
+            "equal_people",
+            "custom",
+            "budget_fit",
+            "provider"
+          ],
+          "default": "equal_rooms"
+        },
+        "roomWeights": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 100
+          }
+        },
+        "amountsByMemberCents": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000000
+          }
+        },
+        "providerFallback": {
+          "type": "boolean",
+          "default": false,
+          "$comment": "Apply equal_people/budget_fit only where the group shares one rent; operator-priced rooms keep their own prices instead of being rejected."
+        }
+      }
+    },
+    "includeUnknownBathrooms": {
+      "type": "boolean",
+      "default": false
+    },
+    "includePossible": {
+      "type": "boolean",
+      "default": false
+    },
+    "includeUnknownPrices": {
+      "type": "boolean",
+      "default": false
+    },
+    "includeEstimates": {
+      "type": "boolean",
+      "default": false
+    },
+    "allowUnusedBedrooms": {
+      "type": "boolean",
+      "default": false
+    },
+    "includeUnknownAvailability": {
+      "type": "boolean",
+      "default": false
+    },
+    "assumeAdditionalCostsComplete": {
+      "type": "boolean",
+      "default": false
+    },
+    "layout": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 12
+      },
+      "$comment": "Occupied room sizes in any order, e.g. [1,2] = one private room + one double. Must add up to the member count. The response layouts facet ignores this filter so a UI can offer alternatives."
+    },
+    "collapse": {
+      "enum": [
+        "building"
+      ],
+      "$comment": "Return the best option per property (priced, determinate options first) with buildingMatches and buildingLayouts; limit may then be up to 400."
+    }
+  },
+  "$comment": "The backend also checks unique member IDs, exact member coverage in explicit assignments/custom amounts, valid calendar dates and finite numbers. All amounts are USD cents in period; roomWeights correspond to stable returned room indices.",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "assumeAdditionalCostsComplete": {
+            "const": true
+          }
+        },
+        "required": [
+          "assumeAdditionalCostsComplete"
+        ]
+      },
+      "then": {
+        "required": [
+          "additionalCostsByMemberCents"
+        ]
+      }
+    }
+  ]
+}

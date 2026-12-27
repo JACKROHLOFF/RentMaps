@@ -1,0 +1,17 @@
+{
+  "members": [
+    {
+      "id": "Alex",
+      "privacy": "private"
+    },
+    {
+      "id": "Blair",
+      "privacy": "private"
+    }
+  ],
+  "period": "month",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "includePossible": true,
+  "limit": 5
+}

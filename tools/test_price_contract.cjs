@@ -1,0 +1,20 @@
+const assert=require('node:assert/strict');
+const {comparisonQuote:q,priceAge}=require('../public/modules/price-contract.js');
+assert.equal(q({rent:3000,priceBasis:'unit'},{basis:'person'}).amount,null);
+assert.equal(q({rent:3000,priceBasis:'unit'},{basis:'person',people:3}).amount,1000);
+assert.equal(q({rent:1600,priceBasis:'room',roomType:'shared'},{basis:'person'}).amount,null);
+assert.equal(q({rent:1600,priceBasis:'room',roomType:'shared',sharingDetails:{peopleCoveredByQuotedPrice:2}},{basis:'person'}).amount,800);
+assert.equal(q({rent:800,priceBasis:'bed'},{basis:'person'}).amount,800);
+assert.equal(q({rent:800,priceBasis:'bed'},{basis:'total',people:4}).amount,null);
+assert.equal(q({catalogRate:{amount:6000,period:'semester'}},{basis:'person',records:'rental'}).amount,null);
+assert.equal(q({catalogRate:{amount:6000,period:'semester'}},{basis:'person',records:'university',period:'semester'}).amount,6000);
+assert.equal(q({rent:800,priceBasisUnconfirmed:true},{basis:'person'}).amount,null);
+assert.match(priceAge({checkedAt:'2026-11-01T12:00:00Z'}),/^Seen Nov 1$/);
+assert.equal(priceAge({checkedAt:'2026-11-01T12:00:00Z',effectiveDate:'2026-12-01'}),'Seen Nov 1 · from 2026-12-01');
+assert.equal(priceAge({estimate:{mid:900},checkedAt:'2026-11-01'}),'Estimate');
+assert.equal(priceAge({}),'');
+// A shared bed totals to two beds for two people; the per-person quote stays the bed rate.
+assert.equal(q({rent:1380,priceBasis:'bed',roomType:'shared'},{basis:'total',people:2}).amount,2760);
+assert.equal(q({rent:1380,priceBasis:'bed',roomType:'shared'},{basis:'person',people:2}).amount,1380);
+assert.equal(q({catalogRate:{amount:1910,period:'month',basis:'family'}},{basis:'person',records:'university',period:'month'}).amount,null);
+console.log('16 price basis, period, sharing and age checks passed');

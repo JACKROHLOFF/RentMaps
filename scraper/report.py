@@ -1,0 +1,32 @@
+"""Readable source audit. Parcel presence, rental inventory and university catalogs are distinct."""
+import html,os,collections
+ROOT=os.path.join(os.path.dirname(__file__),'..');E=lambda x:html.escape(str(x or ''))
+def write(cov,buildings,rows):
+    mf=[b for b in buildings if b['kind']=='multifamily']; rental={r['id'] for r in rows if r.get('recordType')=='listing'}
+    linked_apns={a for r in rows for a in r.get('parcelApns',[])}
+    rental_apns={a for r in rows if r.get('recordType')=='listing' for a in r.get('parcelApns',[])}
+    covered=[b for b in mf if b['apn'] in rental_apns]
+    sources=collections.defaultdict(list)
+    for r in rows:sources[r['source']].append(r)
+    def row(cells):return '<tr>'+''.join('<td>'+str(c)+'</td>' for c in cells)+'</tr>'
+    source_rows=[]
+    for name,status in sorted(cov['adapters'].items()):
+        group=sources[name];url=next((r.get('url') for r in group if r.get('url')),None)
+        source_rows.append(row([f'<a href="{E(url)}" target="_blank" rel="noopener">{E(name)}</a>' if url else E(name),len(group),sum(bool(r.get('rent')) for r in group),sum(bool(r.get('publishedRate')) for r in group),sum(bool(r.get('catalogRate')) for r in group),E(status)]))
+    stats=[('Rental listings',cov.get('rentalOfferings',0)),('Floor-plan records',cov.get('floorplanRecords',0)),('Rental property catalog records',cov.get('propertyCatalogRecords',0)),('USC catalog room types',cov.get('universityRoomTypes',0)),('USC buildings',cov.get('universityBuildings',0)),('County parcel shapes',cov.get('parcelShapes',0)),('Records matched to a parcel',cov.get('verifiedParcelRecords',0)),('Records with published reference prices',cov.get('recordsWithPricingReferences',0))]
+    page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Housing sources & coverage</title><link rel="stylesheet" href="styles.css"><style>body{display:block;overflow:auto}main{max-width:1050px;margin:auto;padding:36px 24px 80px}h1{font-size:28px;font-weight:600}h2{font-size:18px;font-weight:600;margin:36px 0 12px}p{max-width:830px}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:9px 6px}dl{display:grid;grid-template-columns:minmax(200px,1fr) auto;max-width:650px;margin-top:24px}dt,dd{padding:9px 0;border-bottom:1px solid var(--line);margin:0}dd{font-variant-numeric:tabular-nums}.table-wrap{overflow:auto}</style></head><body><main><a href="/">Back to housing search</a>'''
+    page+=f'<h1>Housing sources &amp; coverage</h1><p class="muted">Updated {E(cov["generated"].replace("T"," "))}</p><p>County parcels establish the map’s property inventory. Rental listings, published floor plans, and university room-type catalogs answer different questions and are counted separately.</p><dl>'+''.join(f'<dt>{E(k)}</dt><dd>{v:,}</dd>' for k,v in stats)+'</dl>'
+    page+=f'<h2>What is covered</h2><p>The search area contains {len(mf):,} residential or mixed-use assessor parcels with {cov["universeUnits"]:,} recorded units. A tracked rental listing is associated with {len(covered):,} of those parcels ({100*len(covered)/max(len(mf),1):.1f}%). A parcel can contain multiple buildings; these are not counts of student apartments or confirmed vacancies.</p><p>This is not a complete list of vacancies. There is no independent inventory of all vacant units in the area. Mapping a property does not mean that its landlord, prices or availability are known.</p>'
+    page+='<h2>Pricing evidence</h2><p>Posted rent comes from an operator’s public listing. Estimates use posted comparables and remain labelled as estimates. They never replace a missing posted rent. Official USC rates retain their semester or monthly period and are not silently converted to monthly prices.</p>'
+    page+='<h2>Location accuracy</h2><p>Parcel outlines are actual LA County assessor geometry. Listings with exact situs matches or a named building registry match identify the associated parcel. Other coordinates are labelled approximate, with no claimed parcel association. The patrol overlay follows the street route published by USC and is reconstructed using OpenStreetMap vertices; it is not a county parcel boundary. The 75 m boundary margin is a search inclusion rule, not an assertion of patrol coverage.</p>'
+    page+='<h2>Sources</h2><div class="table-wrap"><table><tr><th>Source</th><th>Records</th><th>Posted monthly rent</th><th>Private installment rates</th><th>USC period rates</th><th>Collection status</th></tr>'+''.join(source_rows)+'</table></div><p class="muted">Map layers: <a href="https://dps.usc.edu/patrol/" target="_blank" rel="noopener">USC patrol boundary</a> · <a href="https://portal.assessor.lacounty.gov/" target="_blank" rel="noopener">LA County parcels</a></p>'
+    discovery=cov.get('portfolioDiscovery',{})
+    if discovery:
+        page+='<h2>Full property catalogs</h2><p>These catalogs identify rental properties even when no unit is advertised. They do not establish a vacancy, a specific rentable layout, or a current price. Source problems are retained here for follow-up.</p><div class="table-wrap"><table><tr><th>Operator catalog</th><th>Pages discovered</th><th>Mapped records</th><th>Pages needing review</th></tr>'+''.join(row([E(k),v.get('pages','Unknown'),v['records'],len(v.get('errors',[]))]) for k,v in discovery.items())+'</table></div>'
+        for key,info in discovery.items():
+            for problem in info.get('errors',[]):
+                page+=f'<p class="muted">{E(key)}: <a href="{E(problem.get("url"))}" target="_blank" rel="noopener">Source page</a> · {E(problem["error"])}</p>'
+    page+='<h2>Remaining limitations</h2><ul><li>Landlords whose site terms or robots.txt restrict collection or reuse are left out, including some of the largest near campus.</li><li>Photos, floor plans and descriptions are not republished. Open the original listing to see them.</li><li>Social posts, signs, private groups and word-of-mouth vacancies are not systematically covered.</li><li>Capacity estimates require verification for the specific unit. An operator statement is not a legal occupancy determination.</li><li>City violation records are administrative data. No open case found does not establish that a property is safe.</li></ul></main></body></html>'
+    path=os.path.join(ROOT,'public/coverage.html')
+    with open(path+'.tmp','w') as f:f.write(page)
+    os.replace(path+'.tmp',path)

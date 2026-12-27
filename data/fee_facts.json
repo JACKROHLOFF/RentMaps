@@ -1,0 +1,2031 @@
+{
+ "researchedOn": "2026-11-04",
+ "note": "Fees and utility terms read from public listing pages. Absent means unknown.",
+ "facts": [
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10000061",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [],
+     "period": "month",
+     "includedInUtilityPackageMentioned": true,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       125.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "0d8c5d2b82b5",
+    "249929f69a47",
+    "7b9b63154fd1",
+    "5a6deefade70",
+    "98d146619c2b",
+    "8905b1898f87",
+    "10d8f543f601",
+    "71e2f2971eee"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10000062",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [],
+     "period": "month",
+     "includedInUtilityPackageMentioned": true,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       100.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "5ed2508d3d4b",
+    "4c8cd9aa4af9"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10000063",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0,
+      75.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": true
+    },
+    "internetTerms": {
+     "amounts": [],
+     "period": "month",
+     "includedInUtilityPackageMentioned": true,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       100.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     },
+     "tandem": {
+      "monthlyAmounts": [
+       75.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "e5b73abd3e49",
+    "d30cbae3d5c9",
+    "ae7c7e398303",
+    "12a227e105ea",
+    "3185064f0c22",
+    "e2e67c67ac8b",
+    "8489d7808854",
+    "b70f62f502b4",
+    "d3cdd8c353c4",
+    "ca04396dcfe7",
+    "9687f1c80d5a",
+    "15def6991d6b"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10000167",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0,
+      75.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": true
+    },
+    "internetTerms": {
+     "amounts": [],
+     "period": "month",
+     "includedInUtilityPackageMentioned": true,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       125.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "b4ecfd702488",
+    "d7fa1956eba4",
+    "979853f9248c",
+    "8a0345e93a2c",
+    "b6d293f1ca8e",
+    "f5a43f3e066d",
+    "612729edcd93"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10000200",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "tandem": {
+      "monthlyAmounts": [
+       100.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "a06767d7b19a",
+    "a0be3d54fa74",
+    "2b94c2774c6c",
+    "750fe1f25bf1",
+    "a8d7ee39e397",
+    "9045f2943b87",
+    "e63071ffabe1",
+    "2430068ae8f8",
+    "742f98a9eaa7",
+    "c9fe568d95f2",
+    "af0685e71ec6",
+    "9fb596e71b44",
+    "d5789e112d46",
+    "67999c8774ea",
+    "259f186845c7",
+    "9494fb90b364",
+    "ccd3f0a2774c",
+    "983f644b322b"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10000221",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       125.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     },
+     "tandem": {
+      "monthlyAmounts": [
+       100.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "8260b9d9d131",
+    "1f84e883bc64",
+    "3a24b9aec9f5",
+    "b9c6d6427bf0",
+    "8941c0bf9a3a",
+    "da416806b863",
+    "fea99f613254",
+    "d2d2ffe87eb6",
+    "b6dfd3312f1f",
+    "bf903cc993d3",
+    "4fce6cab481c",
+    "234b4560c664"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10000238",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0,
+      75.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": true
+    },
+    "internetTerms": {
+     "amounts": [],
+     "period": "month",
+     "includedInUtilityPackageMentioned": true,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       125.0,
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "ef8ee39adc4c",
+    "b064ea9613c5",
+    "caca3cf0cd85",
+    "60555afa2ef9",
+    "30593e42dfe6",
+    "ac40a22b6150",
+    "92d3dff401d5",
+    "67bd328acdc5",
+    "ab9ad66a28d3",
+    "38629ecee4a6",
+    "850314816c8e",
+    "755f022f65ff",
+    "bc0cb499bb94",
+    "58e61dab9b50"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10019963",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      15.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       150.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "aa1b9fc78b3e",
+    "578e8f7a32f7",
+    "ba260206fce7",
+    "f625327ba22d",
+    "f354502c2e43",
+    "0ec53799f4dd",
+    "237da4f94aac",
+    "3bebcdd43975",
+    "b15f900e1ff7"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10020002",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "included_allowance_with_overage",
+     "amounts": [
+      115.0
+     ],
+     "period": "month",
+     "basis": "not stated",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {},
+    "depositRentMultiples": [
+     1,
+     2
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "b1d29021a0fb",
+    "494440b7474b",
+    "82a2477a1653"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10020004",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0,
+      75.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": true
+    },
+    "internetTerms": {
+     "amounts": [],
+     "period": "month",
+     "includedInUtilityPackageMentioned": true,
+     "requiresClarification": false
+    },
+    "parkingTerms": {},
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "2ac17cbb1c8e"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/10020005",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       100.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1,
+     2
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "99dc36ef265f",
+    "b23d0b59902b",
+    "4d6266cbe771",
+    "bf9576d63155",
+    "0a824c91cac4",
+    "afdff7ee2989"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000037",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       0.0,
+       100.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "ffd98abe85a6",
+    "7d664d722d18",
+    "82363f2de806",
+    "948c7ebbcaf7",
+    "6282965cbf19",
+    "5e6c33e03484",
+    "cc5d63329915",
+    "a1a97fea3640",
+    "527a23680400",
+    "2290b2d915a2",
+    "2861bbd40509",
+    "9ad4561fab72",
+    "5472e0e96524",
+    "ef03fafaac88",
+    "080eb86c59ac",
+    "552d9a452a16",
+    "d62a219e90fb",
+    "ac79cd33fe4f",
+    "8ecc9467c09b"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000038",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       0.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "c9cc436ff981",
+    "0cc7623e4cfb",
+    "5a4e04edb824",
+    "209a8be41a88",
+    "5a5f952575d7",
+    "9247137bc514",
+    "548944dd91f0",
+    "3ed764923aa7",
+    "2046323904ff",
+    "5e3e8a516dd2",
+    "50ed45222eb9",
+    "a067260c5ed4",
+    "e8b0d0c58f13",
+    "dba935dcc525",
+    "27b9d6f97b51",
+    "5d8ed19549d0",
+    "fe7f82afd7d1",
+    "d3f24e55fe6f",
+    "345ab2a6f067",
+    "5a0dfc0f78ef",
+    "6fb1bf2ed921"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000056",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       100.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "437a0af819b9",
+    "cee8725d1e27",
+    "781b8d87abc8",
+    "f02f77e38200",
+    "b033860b2555",
+    "2bccd4f3ee00",
+    "eabe72ddb923",
+    "802f41662df0",
+    "121a04375dfb",
+    "0bff3ce2d801",
+    "e2b4e9b80edc",
+    "0a51aec857a3"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000082",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       125.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "2e06408afe91",
+    "e70764d4ac28",
+    "3cdd75d2a3d1",
+    "ad00509cd8b3",
+    "c2e391c17d2b",
+    "122453b7b2b0",
+    "94609e85d0d3",
+    "2c2f14495158",
+    "90d6b81d84a9",
+    "9269359b9b7a",
+    "827713464a1b",
+    "72e965bf50e3",
+    "3abfed3f4085",
+    "6d5f4f7eda99",
+    "48e506081ce4",
+    "b61b7b9d2f67",
+    "0e3a44f6e3f7",
+    "56dbfb661532",
+    "dba537a86df0",
+    "526dbd787f93",
+    "8838a97608ef",
+    "69d58ead6fa4"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000084",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       75.0,
+       100.0
+      ],
+      "permitDepositReportedFree": true,
+      "remoteDepositAmounts": []
+     }
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "38795454c157",
+    "14d9f5926f62",
+    "72930e479c2b",
+    "21c7e65dff1a",
+    "ea4d75110f6b",
+    "bf244fa07e84",
+    "43c7473dc22b",
+    "c80d3b66187d",
+    "9fe1caebe466",
+    "bea01e9de9fc",
+    "ecd1c41fd703",
+    "e23d76451209",
+    "2d877efe33a8",
+    "87c2b964fd9f",
+    "a852b654ddb2",
+    "0a4b24153259",
+    "b3594ee319be",
+    "26e77f1ea0e0",
+    "b28e740313f8",
+    "42371f87a532"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000089",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {},
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "7106b52044b9",
+    "da696c9832a3",
+    "f0f3af8a1f66",
+    "3c0e6140ab4e",
+    "5c416e11d054",
+    "c9c95863b4e4",
+    "1d6eb9e199d7",
+    "871885d5e287",
+    "17b398ff1688",
+    "c77de7e1ae2b",
+    "173015be8558",
+    "559115511dfe",
+    "8ccff0e19aa6"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000112",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "included_allowance_with_overage",
+     "amounts": [
+      115.0
+     ],
+     "period": "month",
+     "basis": "not stated",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {},
+    "depositRentMultiples": [
+     1,
+     2
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ]
+   },
+   "listingIds": [
+    "096d5b98b0a3",
+    "57037dd98347",
+    "3227becd079b",
+    "23624c1141b3",
+    "1f0e86516a13",
+    "8ad060655909"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000149",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "included_allowance_with_overage",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "not stated",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": true,
+     "requiresClarification": true
+    },
+    "parkingTerms": {},
+    "depositRentMultiples": [
+     1
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "2d318ff432a7",
+    "03d25bf9df41",
+    "fda1c78f891b",
+    "8f9570532462",
+    "222531f2c9fd",
+    "685914c56c57",
+    "b66c0e95d911",
+    "250031f1cafb",
+    "0a51bf87b2ec",
+    "c86e2c45e72f",
+    "905705bd2f7b",
+    "d4ce24fad074",
+    "b6a2cd306628",
+    "59f310b6f9b3",
+    "abb6877d288c",
+    "543bf659564c",
+    "83f682c82649",
+    "286d28d437ad"
+   ]
+  },
+  {
+   "sourceUrl": "https://tripalink.com/apartments/los-angeles/usc-off-campus-student-housing/50000155",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     36.0
+    ],
+    "utilityTerms": {
+     "kind": "flat_charge",
+     "amounts": [
+      100.0
+     ],
+     "period": "month",
+     "basis": "person",
+     "doubleOccupancyDiscountMentioned": false
+    },
+    "internetTerms": {
+     "amounts": [
+      20.0
+     ],
+     "period": "month",
+     "includedInUtilityPackageMentioned": false,
+     "requiresClarification": false
+    },
+    "parkingTerms": {
+     "single": {
+      "monthlyAmounts": [
+       125.0,
+       150.0
+      ],
+      "permitDepositReportedFree": false,
+      "remoteDepositAmounts": [
+       50.0,
+       70.0
+      ]
+     },
+     "tandem": {
+      "monthlyAmounts": [
+       125.0,
+       175.0
+      ],
+      "permitDepositReportedFree": false,
+      "remoteDepositAmounts": [
+       50.0,
+       70.0
+      ]
+     }
+    },
+    "depositRentMultiples": [
+     1,
+     2
+    ],
+    "insuranceApproxMonthlyAmounts": [
+     10.0,
+     15.0
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100.0
+    ]
+   },
+   "listingIds": [
+    "5756833540fe",
+    "ce0d0cab59d6",
+    "cbf05caf32c3",
+    "fe6b3159a316",
+    "28eea095a4f1",
+    "c7cf71dc3cc0",
+    "b76306fa81c9",
+    "e2c94ad98746",
+    "18c5d2377e46",
+    "840776d95216",
+    "4944dbd00ba8",
+    "bf414a7c61e9"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1137-w-37th-dr",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "796c3b982aab",
+    "078255647b9a",
+    "b8cbe154d967",
+    "cf86b773769b",
+    "5f78647c412d"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1151-w-37th-dr",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "ccc4fd18d354",
+    "285915e0c409",
+    "9e0f78482def",
+    "65a2ed8defd1",
+    "8335db4a9538",
+    "a95c53ec257e",
+    "2572b3535598",
+    "abd060ab1b4d",
+    "41fff5e01d22",
+    "9c979d2a45d3",
+    "f253664d238b"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1167-w-37th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "6cb233b7520c",
+    "c82d567edd29",
+    "c88d86749a48",
+    "3e4f8390c259",
+    "68e663814a0b",
+    "e96c0b6cda0d",
+    "eb761243b54d",
+    "8147a0c7f150",
+    "4ed805365dab",
+    "b6b203ed5f9a",
+    "5450bc8d7748",
+    "f0086f7eceb8",
+    "7094a86e9db5",
+    "1944eb7a162c"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1171-w-37th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "23c7cfb84d95",
+    "715dbae89f8c",
+    "3e1e585c0032",
+    "346462a8f88c",
+    "d3faa783c2ff",
+    "57e22a1b7bb6",
+    "7e7de620bfaf",
+    "e672571c2c1c",
+    "d2f2f3bc32a2",
+    "40916e1b0f1e",
+    "84bf818a9ab1",
+    "80408d4fcb0e"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1186-w-37th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "2d8c1e97cfb0",
+    "e7b6cc6ffbef",
+    "e5ab51adb878",
+    "69e7aad944ac",
+    "5e7c28476127",
+    "8836a70918bb",
+    "37bddf179a57",
+    "88066e882cb7",
+    "e72a067c8f48",
+    "941bbc2dda22",
+    "9d2673edabc0",
+    "4457c3c8c130",
+    "6c60c8bd1447",
+    "153aa9bfa5dd",
+    "50b1db4a3fcd",
+    "4b22297a541d",
+    "88363a372ef7",
+    "8edec0becf0b",
+    "4acc523b1af3",
+    "7dd40c740ec7",
+    "434266a4739c",
+    "dad889beb171",
+    "c27000643d06",
+    "666bd853c6fb",
+    "7c342cebdf9c"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1204-w-37th-dr",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "ce0cb1cc31c0",
+    "9c5f380bed15",
+    "26ff7a1129d8",
+    "f21bf08f7a0f",
+    "bfef6cd270b8",
+    "bbed19252a69",
+    "83080056f6e9",
+    "79558af03811",
+    "c4f18001e739",
+    "cf79bb547d39",
+    "7101cd58fa2c",
+    "c66fb8693217",
+    "8fd0eae6a7a7",
+    "d1ca1b3d16d0"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1223-w-37th-dr",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "83a776d896a9",
+    "253e3b577b7e",
+    "338e45706b52",
+    "163f228beccd",
+    "8bd3f5518c40",
+    "1412acbf8acf",
+    "71d6837e3f9b",
+    "40f54d0e2a6f",
+    "8a02c9866f75",
+    "a198ecd02902",
+    "7023bdf8c526",
+    "e6e896db49d0",
+    "96fa35ffa2b5",
+    "97beac519bbe",
+    "111f3dd1468e",
+    "fbd08a8d27ef",
+    "7f074bd79231",
+    "32c93568fc1a",
+    "59c946c6dfe7",
+    "3fd76bece9f9",
+    "0859d63b92dd",
+    "5af9dec16b92",
+    "bf73bf92c77c",
+    "06ddcebf92a9",
+    "c1f8f2821315",
+    "4989b665e01e",
+    "cf112c2504f6",
+    "2942ff7b8b6e",
+    "79fb0edcebd0",
+    "5c7df728691d",
+    "d19e2ca9ea87",
+    "a3192c822567",
+    "1e7512b86aed",
+    "5b43d78acb9e",
+    "bbcebd9125c0"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1252-w-37th-st",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "6df15ea98a34",
+    "5d4072ff9cf3",
+    "704894238571",
+    "260f83db2692",
+    "93c8508e3598",
+    "b869f6b52fec",
+    "47e54f941a2d",
+    "dde90b11f1cd",
+    "cbb499d90dfb",
+    "b8705c827572",
+    "2baf3aaaeb43",
+    "96ad5bbf2b50",
+    "f18451a61519",
+    "fd0c9efb010d",
+    "1277447ce33d",
+    "4e9078c2a7bc",
+    "02e5c6a1a18a",
+    "e38c1aa7de80",
+    "03c88d92e651",
+    "64b209f1e0b8",
+    "dad9d2c623b5",
+    "f6fecb6d6a29",
+    "b89eee2f7fa2"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1314-w-35th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "1029471ab2ec",
+    "a8802cc2e507",
+    "a21865cff5ab",
+    "87354150ee50",
+    "313a56593218",
+    "37dfe362dda4",
+    "b9d37521d812",
+    "6b49a22a6baf",
+    "246f55e7ef7b",
+    "b5c58248051d",
+    "a56987418df7",
+    "9ecbd5ebce0d",
+    "eb5e240d8d59",
+    "2b0becb6e74d",
+    "96f6e622f585",
+    "25d885ac25a8",
+    "f99ad2c4fa66",
+    "232cc8e2f6fa",
+    "c7e50644cf65",
+    "b1dff5a0b257"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1326-w-35th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "61dd535ba34a",
+    "1a193f15893b",
+    "167e03d7acb2",
+    "19ce9e5b67ad",
+    "3bf0cc990df2",
+    "62bb3f44bade",
+    "49cc092e1949",
+    "245e40be2a66",
+    "d1baad822594",
+    "ef887245f41e",
+    "b7b654a0a0d6",
+    "94e9447ed0da",
+    "5f2744da0c34",
+    "d6734f06f912",
+    "69c21934f6aa",
+    "bde6db1948fe",
+    "968a44dcc90b",
+    "09be69029b58",
+    "22cd4c693367",
+    "202d70fba854",
+    "fa2611b68f43",
+    "219f90d35345",
+    "8df4c44372e6",
+    "6f1a2033b719",
+    "89f16c9a9531",
+    "555a341d5958",
+    "29ff6da6f90a",
+    "95f006c689cb",
+    "4c2196bfc63a",
+    "653fce082517",
+    "1553b36af210",
+    "95db996021a8",
+    "316bcb051e17",
+    "7cbf5e7063c0",
+    "5547f9239e97",
+    "d73a9281d40a",
+    "d55c742fbe48",
+    "99490ae76908",
+    "a972e9ed62e1",
+    "1cf1424a7924",
+    "ee00e2b17f71",
+    "89c7d690fd23",
+    "766e1a020b50",
+    "711be7bd18f0",
+    "8edd6ea8ecfe",
+    "d5254ab2af9f",
+    "efcb713f3067",
+    "a00902f268c3"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1334-w-37th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "66f801f6b3b0",
+    "b54fdda77dba",
+    "57b66346024f",
+    "d916cf0e9d0b",
+    "f264396edb77",
+    "e21c67dc363d",
+    "13a0c6ae4ee7",
+    "4031c15b0b37",
+    "62f0920eb8f8",
+    "65c87138675e"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1348-w-35th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "9bc4b1ae0456",
+    "a3e9ba5d00db",
+    "2e4bf71d877f",
+    "c24afcbf7085",
+    "782f3b3705b1",
+    "fd982c132353",
+    "5365f8000d25",
+    "7b80ec9e697a",
+    "e56c1adf52a4",
+    "9a24ff698226",
+    "5d31c9355599",
+    "3b8ba9f9b369"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1348-w-37th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "9ca85bb3cd25",
+    "279c277dcf25",
+    "0f5b1005ab55",
+    "de0e75a23761",
+    "dc5b58a599cb",
+    "5a1965ae3d0d",
+    "6f366743f96d",
+    "3459ddca11b1"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1377-w-36th-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "f0872ee2f185",
+    "2d2bcc374ca3",
+    "54888d704ac6",
+    "af9434a4bc7b",
+    "1a12636d522c",
+    "c091eef6ed31",
+    "07db80162e2c",
+    "c09513c9dec3",
+    "bd858c8cb998",
+    "d05fe1882b27",
+    "9fb370b5c08f",
+    "b5d8fc4085f4",
+    "152227a49a4e",
+    "0301bb808a92",
+    "7bd4dd9fe89f",
+    "f9a787421ecb",
+    "1a4e72bce26e",
+    "bf6ca5186c2d",
+    "cc73f421fd94",
+    "553b83a5231d"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/1419-w-35th-st",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "3aeca939a42d",
+    "bc8a7e3e702c",
+    "0601c60d2713",
+    "1f1b444d9c9a",
+    "4c711fb1fd90",
+    "a5ee3d63b1b8",
+    "e5f866c39db3",
+    "bac0f092a529",
+    "5633ba043eed",
+    "509ad276eddc",
+    "7c6d922b9c04",
+    "40b1f415944b",
+    "c5a6a1cc3570",
+    "8f5134c7f739",
+    "76d59cea3bb1",
+    "cd64abe78cb3",
+    "7c91621b9248",
+    "786f07b6d7c7",
+    "4538db94a252",
+    "30e330b75eb4",
+    "f095ce4e46fb",
+    "2f9e3de9811d",
+    "2884cc5afefa"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/3001-van-buren-pl",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "50bef37f9856",
+    "e772791d1bce",
+    "e7e3252b7d47",
+    "1c15395fbb75",
+    "009b8cb6d991",
+    "caec35b8239a",
+    "5883f9b1d651",
+    "5c2c6320761b",
+    "06c614d0e777",
+    "200ee98693cf",
+    "2726b41ee206",
+    "2dde4e24c556",
+    "fe1b7495e16a",
+    "eb989b9b9433",
+    "307b7669f49e",
+    "c93397e81857",
+    "c0df9a473432",
+    "45e7b82d117c",
+    "5cddd09eb32a",
+    "85fac43c4d5f",
+    "a6eac3865f2b",
+    "0924795cb40b",
+    "32c7a1e97443",
+    "28cf157994e6",
+    "be44dae53f7d"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/3111-walton-ave",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "2f1323adbc67",
+    "0c2f595cbc56",
+    "35311b23a511",
+    "c70b1320f484"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/3430-walton-ave",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "d2eb31596b7b",
+    "38646512ec7a",
+    "ff2cd30621ee",
+    "4400bedc4bc8",
+    "efeecb2c90c3",
+    "7ca4cb8bec14",
+    "800ab69d4735",
+    "d662d518ad26",
+    "f0f9069367c7",
+    "8a8b8723a05e",
+    "2e87c4dbe69d",
+    "b1b3027ffebf"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/3437-s-catalina-st",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "f4539289b9b9",
+    "36c8c7518aef",
+    "3ad2535203fc",
+    "f0351187160c",
+    "96375b474da0",
+    "5eb97f8d94ca"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/3505-raymond-ave",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "fcbd7cd4b3c8",
+    "17e304d6e775",
+    "422f49ee803f"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/3507-s-budlong-ave",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "9e9b200c54bd",
+    "43adcfcdfa05",
+    "625c1adff722",
+    "7c1f65d7361a",
+    "07cd43f71ac1"
+   ]
+  },
+  {
+   "sourceUrl": "https://www.moohousing.com/properties/3509-s-budlong-avenue",
+   "checkedOn": "2026-11-04",
+   "fields": {
+    "applicationFeeAmounts": [
+     45.0
+    ],
+    "insuranceRequired": true,
+    "utilityTerms": {
+     "kind": "excluded_actual_usage_shared",
+     "basis": "tenants sharing property",
+     "amounts": []
+    },
+    "depositRentMultiples": [
+     1
+    ],
+    "extraOccupantMonthlyAmounts": [
+     100,
+     200
+    ],
+    "petDeposit": 500
+   },
+   "listingIds": [
+    "8dd9331065e7",
+    "d1fea2cad8d6"
+   ]
+  }
+ ]
+}

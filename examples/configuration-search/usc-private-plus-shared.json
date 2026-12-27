@@ -1,0 +1,27 @@
+{
+  "members": [
+    {
+      "id": "Alex",
+      "privacy": "private",
+      "rentBudgetCents": 900000,
+      "studentLevel": "undergraduate"
+    },
+    {
+      "id": "Blair",
+      "privacy": "shared",
+      "rentBudgetCents": 700000,
+      "studentLevel": "undergraduate"
+    },
+    {
+      "id": "Casey",
+      "privacy": "shared",
+      "rentBudgetCents": 700000,
+      "studentLevel": "undergraduate"
+    }
+  ],
+  "period": "semester",
+  "academicYear": "2026-2027",
+  "bedrooms": 2,
+  "includePossible": false,
+  "limit": 5
+}

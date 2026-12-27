@@ -1,0 +1,16 @@
+{
+  "source": "City of Los Angeles multi-family utility allowances (HACLA Section 8)",
+  "sourceUrl": "https://www.hacla.org/en/about-section-8/utility-allowances",
+  "effective": "2025-12-01",
+  "period": "month",
+  "basis": "unit",
+  "moneyUnit": "USD",
+  "bedroomColumns": [0, 1, 2, 3, 4],
+  "note": "Low is basic use; high adds A/C (electric) or gas space heating. Water covers water and sewer. Units above 4 bedrooms use the 4-bedroom column. A public stand-in for usage, not a building's actual bill or allocated RUBS charge. Mirrors ALLOWANCE in public/modules/utilities.js.",
+  "services": {
+    "electric": { "low": [17, 24, 30, 37, 47], "high": [25, 35, 44, 54, 69] },
+    "gas": { "low": [13, 18, 23, 29, 36], "high": [22, 30, 39, 48, 60] },
+    "water": { "low": [61, 85, 109, 133, 169], "high": [61, 85, 109, 133, 169] },
+    "trash": { "low": [56, 56, 56, 56, 56], "high": [56, 56, 56, 56, 56] }
+  }
+}
